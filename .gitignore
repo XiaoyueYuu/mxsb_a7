@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.streamlit/secrets.toml
+.venv/
+venv/
+env/
+
+# Local data and generated artifacts
+data/
+
+# IDE files
+.idea/
+.vscode/
